@@ -1,0 +1,118 @@
+{
+  "gateway": {
+    "status": "online",
+    "version": "1.0.0",
+    "uptime": 86400,
+    "activeSessions": 3,
+    "lastRestart": "2026-02-07T09:00:00Z"
+  },
+  "nodes": [
+    {
+      "id": "node-001",
+      "name": "Home Server",
+      "type": "linux",
+      "status": "online",
+      "lastSeen": "2026-02-08T09:55:00Z"
+    },
+    {
+      "id": "gateway-node",
+      "name": "OpenClaw Gateway",
+      "type": "gateway",
+      "status": "online",
+      "lastSeen": "2026-02-08T09:55:00Z"
+    }
+  ],
+  "subagents": [
+    {
+      "id": "github-agent",
+      "name": "GitHub Agent",
+      "type": "github",
+      "status": "idle",
+      "taskCount": 42,
+      "lastActivity": "2026-02-08T09:30:00Z",
+      "description": "Handles GitHub operations"
+    },
+    {
+      "id": "web-search-agent",
+      "name": "Web Search Agent",
+      "type": "search",
+      "status": "running",
+      "taskCount": 128,
+      "lastActivity": "2026-02-08T09:54:00Z",
+      "description": "Performs web searches"
+    },
+    {
+      "id": "file-agent",
+      "name": "File Operations Agent",
+      "type": "filesystem",
+      "status": "idle",
+      "taskCount": 256,
+      "lastActivity": "2026-02-08T09:45:00Z",
+      "description": "Manages file operations"
+    },
+    {
+      "id": "notification-agent",
+      "name": "Notification Agent",
+      "type": "messaging",
+      "status": "running",
+      "taskCount": 512,
+      "lastActivity": "2026-02-08T09:55:00Z",
+      "description": "Sends notifications and alerts"
+    },
+    {
+      "id": "docker-agent",
+      "name": "Docker Agent",
+      "type": "container",
+      "status": "error",
+      "taskCount": 15,
+      "lastActivity": "2026-02-08T08:00:00Z",
+      "description": "Manages Docker containers"
+    }
+  ],
+  "recentActivity": [
+    {
+      "id": "act-001",
+      "subagent": "Web Search Agent",
+      "description": "Searched for 'Clawdi dashboard examples'",
+      "status": "completed",
+      "timestamp": "2026-02-08T09:54:00Z",
+      "duration": "2.3s"
+    },
+    {
+      "id": "act-002",
+      "subagent": "Notification Agent",
+      "description": "Sent heartbeat notification",
+      "status": "completed",
+      "timestamp": "2026-02-08T09:55:00Z",
+      "duration": "0.1s"
+    },
+    {
+      "id": "act-003",
+      "subagent": "Docker Agent",
+      "description": "Restart container 'nginx-proxy'",
+      "status": "failed",
+      "timestamp": "2026-02-08T08:00:00Z",
+      "duration": "5.2s"
+    },
+    {
+      "id": "act-004",
+      "subagent": "GitHub Agent",
+      "description": "Created repository 'clawdi-dashboard'",
+      "status": "completed",
+      "timestamp": "2026-02-08T09:30:00Z",
+      "duration": "3.1s"
+    },
+    {
+      "id": "act-005",
+      "subagent": "File Agent",
+      "description": "Cleaned up temp files",
+      "status": "completed",
+      "timestamp": "2026-02-08T09:45:00Z",
+      "duration": "1.8s"
+    }
+  ],
+  "systemInfo": {
+    "dashboardVersion": "1.0.0",
+    "generatedAt": "2026-02-08T09:55:00Z"
+  }
+}
